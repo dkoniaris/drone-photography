@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Χτίζει assets + photos.json για το site από τα exports του Photos."""
 import os, sys, json, datetime, math, pathlib
+from collections import Counter
 from PIL import Image, ImageStat, ImageFilter
 from PIL.ExifTags import TAGS
 
@@ -8,6 +9,7 @@ SRC = pathlib.Path(os.path.expanduser("~/Documents/_Projects/drone-originals"))
 SITE = pathlib.Path(os.path.expanduser("~/Documents/_Projects/drone-photography"))
 OUT_F = SITE / "assets/p"
 OUT_T = SITE / "assets/t"
+EXCLUDED = {l.strip() for l in (SITE / "exclude.txt").read_text().split("\n") if l.strip()}
 
 # όνομα, κέντρο (lat, lon)
 AREAS = [
@@ -91,10 +93,13 @@ def main():
             if dist > 25: area = "other"
         slug = f"{area}-{dt:%Y%m%d-%H%M%S}" if dt else f"{area}-{f.stem}"
         slug = slug.lower().replace(" ", "")
+        if slug in EXCLUDED:  # πρόσωπα/προσωπικές φωτογραφίες
+            continue
         import hashlib
         photos.append({"hash": dhash(im), "md5": hashlib.md5(f.read_bytes()).hexdigest(),
                        "slug": slug, "src": str(f), "area": area,
                        "dt": dt, "date": dt.strftime("%Y-%m-%d") if dt else "",
+                       "lat": round(gps[0], 5) if gps else None, "lon": round(gps[1], 5) if gps else None,
                        "w": im.size[0], "h": im.size[1], "score": round(sharpness(im), 1)})
         if n % 50 == 0: print("read", n, "/", len(files), flush=True)
 
@@ -121,6 +126,17 @@ def main():
     photos = kept
     print(f"dedupe: {before} -> {len(photos)}", flush=True)
 
+    # όσες δεν έχουν GPS: αν την ίδια μέρα έχουμε >=3 φωτό γνωστής περιοχής, παίρνουν εκείνη
+    byday = {}
+    for p in photos:
+        if p["area"] != "other" and p["date"]:
+            byday.setdefault(p["date"], []).append(p["area"])
+    for p in photos:
+        if p["area"] == "other" and p["date"]:
+            c = Counter(byday.get(p["date"], []))
+            if c and c.most_common(1)[0][1] >= 3:
+                p["area"] = c.most_common(1)[0][0]
+
     # dedupe slugs
     used = {}
     for p in photos:
@@ -141,6 +157,10 @@ def main():
     rank = {a[0]: i for i, a in enumerate(AREAS)}
     photos.sort(key=lambda p: p["date"], reverse=True)          # νεότερες πρώτα
     photos.sort(key=lambda p: rank.get(p["area"], 99))          # σταθερό: ανά περιοχή
+    keep = {p["slug"] + ".jpg" for p in photos}
+    for d in (OUT_F, OUT_T):                      # καθάρισμα ορφανών
+        for f in d.iterdir():
+            if f.suffix == ".jpg" and f.name not in keep: f.unlink()
     for p in photos:
         p.pop("src"); p.pop("md5"); p.pop("dt"); del p["w"], p["h"]
     (SITE / "photos.json").write_text(json.dumps(photos, ensure_ascii=False, separators=(",", ":")))
