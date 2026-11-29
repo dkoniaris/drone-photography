@@ -284,6 +284,9 @@ const AREAS = [
   ['pieria','Πιερία'],['meteora','Μετέωρα'],['bulgaria','Βουλγαρία'],['other','Άλλες']
 ];
 const AREA = Object.fromEntries(AREAS);
+// ονόματα ανά φωτογραφία (αν δεν υπάρχει, μπαίνει το όνομα της περιοχής)
+const PLACES = { 'other-20250227-030711':'Είσοδος Κομοτηνής' };
+const placeName = p => PLACES[p.slug] || AREA[p.area];
 // ΣΥΜΠΛΗΡΩΣΕ στοιχεία επικοινωνίας ('' = κρύβεται το κουμπί)
 const CONTACT = { email:'koniarisdimitrios@hotmail.com', instagram:'', facebook:'' };
 const HERO = [
@@ -396,8 +399,8 @@ function render(reset){
   grid.insertAdjacentHTML('beforeend', slice.map((p,k)=>{
     const i=shown+k;
     return `<button class="tile" data-i="${i}" aria-label="Άνοιγμα: ${AREA[p.area]}, ${dateGr(p.date)}">
-      <img src="assets/t/${p.slug}.jpg" alt="${AREA[p.area]} από ψηλά — αεροφωτογραφία από drone" loading="lazy" decoding="async">
-      <span class="cap"><b>${AREA[p.area]}</b><i>${dateGr(p.date)}</i></span>
+      <img src="assets/t/${p.slug}.jpg" alt="${placeName(p)} από ψηλά — αεροφωτογραφία από drone" loading="lazy" decoding="async">
+      <span class="cap"><b>${placeName(p)}</b><i>${dateGr(p.date)}</i></span>
     </button>`;}).join(''));
   [...grid.querySelectorAll('.tile:not(.in)')].forEach((t,n)=>{ t.style.transitionDelay=(Math.min(n,8)*35)+'ms'; tio.observe(t); });
   grid.querySelectorAll('.tile').forEach(t=>t.onclick=()=>openLb(+t.dataset.i));
@@ -414,7 +417,7 @@ let li=0;
 function openLb(i){
   li=i; const p=view[i];
   lbImg.src=`assets/p/${p.slug}.jpg`; lbImg.alt=AREA[p.area];
-  lbCap.textContent=AREA[p.area]; lbArea.textContent=dateGr(p.date);
+  lbCap.textContent=placeName(p); lbArea.textContent=dateGr(p.date);
   lbCount.textContent=String(i+1).padStart(2,'0')+' / '+String(view.length).padStart(2,'0');
   lb.classList.add('on'); document.body.classList.add('lock');
   [i-1,i+1].forEach(j=>{ const q=view[(j+view.length)%view.length]; if(q) new Image().src=`assets/p/${q.slug}.jpg`; });

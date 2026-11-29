@@ -126,6 +126,10 @@ def main():
     photos = kept
     print(f"dedupe: {before} -> {len(photos)}", flush=True)
 
+    # χειροκίνητες εξαιρέσεις περιοχής
+    for p in photos:
+        if p["slug"] in ("other-20250227-030711",): p["area"] = "komotini"
+
     # όσες δεν έχουν GPS: αν την ίδια μέρα έχουμε >=3 φωτό γνωστής περιοχής, παίρνουν εκείνη
     byday = {}
     for p in photos:
