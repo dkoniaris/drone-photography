@@ -1,0 +1,650 @@
+[
+ {
+  "file": "assets/img/komotini-01.jpg",
+  "title": "ΤΟ ΣΠΑΘΙ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-02.jpg",
+  "title": "ΤΟ ΣΠΑΘΙ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-03.jpg",
+  "title": "ΠΛΑΤΕΙΑ ΕΙΡΗΝΗΣ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-04.jpg",
+  "title": "ΠΛΑΤΕΙΑ ΕΙΡΗΝΗΣ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-05.jpg",
+  "title": "ΝΟΜΑΡΧΙΑ ΡΟΔΟΠΗΣ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-06.jpg",
+  "title": "ΝΟΜΑΡΧΙΑ ΡΟΔΟΠΗΣ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-07.jpg",
+  "title": "ΕΥΑΓΓΕΛΙΣΜΟΣ ΤΗΣ ΘΕΟΤΟΚΟΥ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-08.jpg",
+  "title": "ΡΟΛΟΙ ΚΟΜΟΤΗΝΗΣ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-09.jpg",
+  "title": "Kosmopolis center",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-10.jpg",
+  "title": "Kosmopolis center",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-11.jpg",
+  "title": "Kosmopolis center",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-12.jpg",
+  "title": "ΣΤΑΘΜΟΣ ΟΣΕ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-13.jpg",
+  "title": "ΣΤΑΘΜΟΣ ΟΣΕ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-14.jpg",
+  "title": "ΠΕΡΙΟΧΗ ΣΤΑΘΜΟΥ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-15.jpg",
+  "title": "ΕΙΣΟΔΟΣ ΚΟΜΟΤΗΝΗΣ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-16.jpg",
+  "title": "ΕΙΣΟΔΟΣ ΚΟΜΟΤΗΝΗΣ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-17.jpg",
+  "title": "ΚΟΜΟΤΗΝΗ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-18.jpg",
+  "title": "ΠΕΡΙΟΧΗ ΠΛΑΚΑΣ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-19.jpg",
+  "title": "ΠΕΡΙΟΧΗ ΕΚΤΕΝΕΠΟΛ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-20.jpg",
+  "title": "ΔΗΜΟΤΙΚΟ ΣΤΑΔΙΟ ΚΟΜΟΤΗΝΗΣ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-21.jpg",
+  "title": "ΠΑΛΙΑ ΟΔΟΣ ΞΑΝΘΗΣ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 3000
+ },
+ {
+  "file": "assets/img/komotini-22.jpg",
+  "title": "ΚΙΚΙΔΙΟ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-23.jpg",
+  "title": "ΞΕΝΙΑ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/komotini-24.jpg",
+  "title": "ΝΟΣΟΚΟΜΕΙΟ",
+  "cat": "komotini",
+  "catLabel": "Komotini",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-01.jpg",
+  "title": "ΛΙΜΑΝΙ ΦΑΝΑΡΙΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-02.jpg",
+  "title": "ΛΙΜΑΝΙ ΦΑΝΑΡΙΟ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-03.jpg",
+  "title": "ΛΙΜΑΝΙ ΦΑΝΑΡΙΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-04.jpg",
+  "title": "ΛΙΜΑΝΙ ΦΑΝΑΡΙΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-05.jpg",
+  "title": "ΛΙΜΑΝΙ ΦΑΝΑΡΙΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-06.jpg",
+  "title": "ΛΙΜΑΝΙ ΦΑΝΑΡΙΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-07.jpg",
+  "title": "ΠΑΡΑΛΙΑ ΦΑΝΑΡΙΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-08.jpg",
+  "title": "ΠΑΡΑΛΙΑ ΦΑΝΑΡΙΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-09.jpg",
+  "title": "ΠΑΡΑΛΙΑ ΦΑΝΑΡΙΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-10.jpg",
+  "title": "ΠΑΡΑΛΙΑ ΦΑΝΑΡΙΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-11.jpg",
+  "title": "ΠΑΡΑΛΙΑ ΦΑΝΑΡΙΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-12.jpg",
+  "title": "ΛΙΜΑΝΙ ΙΜΕΡΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-13.jpg",
+  "title": "DJI_0023.JPG.jpg",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-14.jpg",
+  "title": "ΛΙΜΑΝΙ ΙΜΕΡΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-15.jpg",
+  "title": "ΒΑΛΤΟΣ ΙΜΕΡΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-16.jpg",
+  "title": "ΠΑΡΑΛΙΑ ΙΜΕΡΟΥ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-17.jpg",
+  "title": "ΛΙΜΑΝΙ ΠΟΡΤΟ ΛΑΓΟΥΣ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-18.jpg",
+  "title": "ΛΙΜΑΝΙ ΠΟΡΤΟ ΛΑΓΟΥΣ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-19.jpg",
+  "title": "ΛΙΜΑΝΙ ΠΟΡΤΟ ΛΑΓΟΥΣ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-20.jpg",
+  "title": "ΠΟΡΤΟ ΛΑΓΟΣ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-21.jpg",
+  "title": "ΑΓΙΟΣ ΝΙΚΟΛΑΟΣ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-22.jpg",
+  "title": "ΑΓΙΟΣ ΝΙΚΟΛΑΟΣ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-23.jpg",
+  "title": "ΑΓΙΟΣ ΝΙΚΟΛΑΟΣ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/sea-24.jpg",
+  "title": "ΑΓΙΟΣ ΝΙΚΟΛΑΟΣ",
+  "cat": "sea",
+  "catLabel": "Sea Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-01.jpg",
+  "title": "ΣΠΑΘΙ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-02.jpg",
+  "title": "ΣΠΑΘΙ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-03.jpg",
+  "title": "ΠΛΑΤΕΙΑ ΕΙΡΗΝΗΣ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-04.jpg",
+  "title": "ΟΔΟΣ ΟΡΦΕΩΣ ΚΟΜΟΤΗΝΗ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-05.jpg",
+  "title": "ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-06.jpg",
+  "title": "ΝΟΜΑΡΧΙΑ ΡΟΔΟΠΗΣ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-07.jpg",
+  "title": "KOSMOPOLIS ΚΟΜΟΤΗΝΗ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-08.jpg",
+  "title": "ΕΙΣΟΔΟΣ ΚΟΜΟΤΗΝΗΣ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-09.jpg",
+  "title": "ΛΕΩΦΟΡΟΣ ΕΘΝΑΡΧΟΥ ΜΑΚΑΡΙΟΥ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-10.jpg",
+  "title": "ΕΡΓΑΤΙΚΕΣ ΚΑΤΟΙΚΙΕΣ ΔΕΗ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-11.jpg",
+  "title": "ΛΕΩΦΟΡΟΣ ΕΘΝΑΡΧΟΥ ΜΑΚΑΡΙΟΥ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-12.jpg",
+  "title": "ΛΕΩΦΟΡΟΣ ΕΘΝΑΡΧΟΥ ΜΑΚΑΡΙΟΥ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-13.jpg",
+  "title": "LIDL ΚΟΜΟΤΗΝΗΣ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/night-14.jpg",
+  "title": "Τσανάκλειος Σχολή",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4898,
+  "h": 3265
+ },
+ {
+  "file": "assets/img/night-15.jpg",
+  "title": "eZy Watermark_21-06-2021_10-28-52PM.JPG.",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4898,
+  "h": 3265
+ },
+ {
+  "file": "assets/img/night-16.jpg",
+  "title": "ΛΕΣΧΗ ΚΟΜΟΤΗΝΑΙΩΝ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4898,
+  "h": 3265
+ },
+ {
+  "file": "assets/img/night-17.jpg",
+  "title": "ΠΛΑΤΕΙΑ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4898,
+  "h": 3265
+ },
+ {
+  "file": "assets/img/night-18.jpg",
+  "title": "ΣΠΑΘΙ - ΝΟΜΑΡΧΙΑ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4898,
+  "h": 3265
+ },
+ {
+  "file": "assets/img/night-19.jpg",
+  "title": "ΠΛΑΤΕΙΑ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4898,
+  "h": 3265
+ },
+ {
+  "file": "assets/img/night-20.jpg",
+  "title": "ΑΓΙΑ ΣΟΦΙΑ",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 4898,
+  "h": 3265
+ },
+ {
+  "file": "assets/img/night-21.jpg",
+  "title": "Photo_6554153_DJI_553_jpg_7452136_0_202171212132_photo_original.jpg",
+  "cat": "night",
+  "catLabel": "Night Landscapes",
+  "w": 5472,
+  "h": 3648
+ },
+ {
+  "file": "assets/img/nature-01.jpg",
+  "title": "ΟΙΚΙΣΜΟΣ ΣΑΡΑΚΑΤΣΑΝΩΝ",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/nature-02.jpg",
+  "title": "ΟΙΚΙΣΜΟΣ ΣΑΡΑΚΑΤΣΑΝΩΝ",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/nature-03.jpg",
+  "title": "ΟΙΚΙΣΜΟΣ ΣΑΡΑΚΑΤΣΑΝΩΝ",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/nature-04.jpg",
+  "title": "ΟΙΚΙΣΜΟΣ ΣΑΡΑΚΑΤΣΑΝΩΝ",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/nature-05.jpg",
+  "title": "tobacco field",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4000,
+  "h": 3000
+ },
+ {
+  "file": "assets/img/nature-06.jpg",
+  "title": "SEEDBEDS",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/nature-07.jpg",
+  "title": "ΒΙΣΤΩΝΙΔΑ ΛΙΜΝΗ",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/nature-08.jpg",
+  "title": "IMG_0539.jpeg",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4032,
+  "h": 3024
+ },
+ {
+  "file": "assets/img/nature-09.jpg",
+  "title": "IMG_0541.jpeg",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4032,
+  "h": 3024
+ },
+ {
+  "file": "assets/img/nature-10.jpg",
+  "title": "DJI_0393.png",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/nature-11.jpg",
+  "title": "DJI_0197.png",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4000,
+  "h": 2250
+ },
+ {
+  "file": "assets/img/nature-12.jpg",
+  "title": "DJI_0394.png",
+  "cat": "nature",
+  "catLabel": "Nature Landscapes",
+  "w": 4000,
+  "h": 2250
+ }
+]
