@@ -166,6 +166,46 @@ footer{padding:clamp(40px,6vw,70px) var(--pad) 30px;border-top:1px solid var(--l
   .rv,.tile{opacity:1;transform:none}
 }
 
+
+/* hud & viewfinder */
+.viewfinder{position:absolute;inset:clamp(16px,2.8vw,44px);z-index:2;pointer-events:none}
+.reticle{position:absolute;width:18px;height:18px;border:1px solid rgba(201,162,39,.42)}
+.reticle.tl{top:0;left:0;border-right:0;border-bottom:0}
+.reticle.tr{top:0;right:0;border-left:0;border-bottom:0}
+.reticle.bl{bottom:0;left:0;border-right:0;border-top:0}
+.reticle.br{bottom:0;right:0;border-left:0;border-top:0}
+
+.hero-hud{position:absolute;right:var(--pad);top:clamp(86px,13vh,124px);z-index:3;pointer-events:none}
+.hud-box{background:rgba(10,10,11,.68);backdrop-filter:blur(14px);border:1px solid rgba(239,233,224,.15);border-radius:6px;padding:12px 18px;display:flex;flex-direction:column;gap:5px;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.hud-line{display:flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:#c9c3ba;line-height:1}
+.hud-line.sub{font-size:9px;color:var(--muted);letter-spacing:.2em}
+.hud-line.loc{font-family:var(--serif);font-size:13px;letter-spacing:.08em;color:var(--fg);margin-top:2px;text-transform:none}
+.hud-line.coord{font-size:9.5px;letter-spacing:.18em;color:var(--gold);font-variant-numeric:tabular-nums}
+.hud-tag{background:rgba(201,162,39,.18);color:var(--gold);padding:2px 6px;border-radius:3px;font-size:8px;letter-spacing:.16em;margin-left:auto}
+.rec-dot{width:7px;height:7px;border-radius:50%;background:#e03131;animation:recPulse 1.8s infinite ease-in-out}
+@keyframes recPulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(.75)}}
+
+.hero-bar{position:absolute;left:0;bottom:0;height:2px;width:0%;background:linear-gradient(90deg,var(--gold),#f3e5ab);z-index:5}
+
+/* tile upgrade */
+.tile{border:1px solid rgba(239,233,224,.07);border-radius:4px;transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.16,1,.3,1),border-color .4s,box-shadow .4s}
+.tile:hover{transform:translateY(-4px) scale(1.012);border-color:rgba(201,162,39,.55);box-shadow:0 18px 40px rgba(0,0,0,.75),0 0 20px rgba(201,162,39,.15);z-index:4}
+
+/* lightbox extras */
+.lb-meta{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:14px;margin-top:6px}
+.lb-map{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);text-decoration:none;border-bottom:1px solid rgba(201,162,39,.35);padding-bottom:1px;transition:.3s}
+.lb-map:hover{color:#fff;border-color:#fff}
+.lb .fs{top:20px;right:76px;font-size:15px}
+
+/* back to top */
+.totop{position:fixed;right:clamp(16px,2.6vw,32px);bottom:clamp(16px,2.6vw,32px);z-index:75;width:44px;height:44px;border-radius:50%;
+  background:rgba(14,14,16,.82);backdrop-filter:blur(14px);border:1px solid var(--line);color:var(--fg);display:grid;place-items:center;
+  font-size:15px;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(12px);transition:.4s}
+.totop.show{opacity:1;pointer-events:auto;transform:none}
+.totop:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-3px)}
+
+@media(max-width:760px){.hero-hud{display:none}}
+
 /* mobile overrides — keep last */
 @media(max-width:700px){
   header{padding:14px 18px;gap:10px}
@@ -195,7 +235,20 @@ footer{padding:clamp(40px,6vw,70px) var(--pad) 30px;border-top:1px solid var(--l
 </header>
 
 <section class="hero" id="top">
+  <div class="viewfinder" aria-hidden="true">
+    <span class="reticle tl"></span><span class="reticle tr"></span>
+    <span class="reticle bl"></span><span class="reticle br"></span>
+  </div>
+  <div class="hero-hud" aria-hidden="true">
+    <div class="hud-box">
+      <div class="hud-line"><span class="rec-dot"></span><span>AERIAL VIEW</span><span class="hud-tag">4K RAW</span></div>
+      <div class="hud-line sub"><span id="hudAlt">ALT 120M</span><span>·</span><span>DJI MAVIC</span></div>
+      <div class="hud-line loc" id="hudLoc">ΘΑΣΟΣ</div>
+      <div class="hud-line coord" id="hudCoord">40.6022° N · 24.7382° E</div>
+    </div>
+  </div>
   <div id="slides" aria-hidden="true"></div>
+  <div class="hero-bar" id="heroBar"></div>
   <div class="hero-inner">
     <p class="eyebrow">Drone photography · Κομοτηνή, Θράκη</p>
     <h1>Ο κόσμος<br><em>από ψηλά</em></h1>
@@ -273,7 +326,14 @@ footer{padding:clamp(40px,6vw,70px) var(--pad) 30px;border-top:1px solid var(--l
   <button class="p" id="lbP" aria-label="Προηγούμενη">←</button>
   <button class="n" id="lbN" aria-label="Επόμενη">→</button>
   <img id="lbImg" alt="">
-  <div class="cap2"><b id="lbCap"></b><span id="lbArea"></span></div>
+  <button class="fs" id="lbFs" aria-label="Πλήρης οθόνη">⛶</button>
+  <div class="cap2">
+    <b id="lbCap"></b>
+    <div class="lb-meta">
+      <span id="lbArea"></span>
+      <a id="lbMap" target="_blank" rel="noopener" class="lb-map" hidden>📍 Χάρτης ↗</a>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -291,8 +351,8 @@ const placeName = p => PLACES[p.slug] || AREA[p.area];
 const CONTACT = { email:'koniarisdimitrios@hotmail.com', instagram:'', facebook:'' };
 const HERO = [
   'thassos-20210811-144438',
-  'makri-20210606-142902',
-  'corfu-20260810-150541',
+  'parga-20220807-002706',
+  'fanari-20210912-120339',
   'komotini-20241030-025021',
   'meteora-20240103-134606',
   'lefkada-20230806-222740'
@@ -325,7 +385,8 @@ function initHero(){
     [...PHOTOS].sort((a,b)=>b.score-a.score).forEach(p=>{ if(!best[p.area]) best[p.area]=p; });
     picks = Object.values(best).slice(0,6);
   }
-  const slides=document.getElementById('slides'), dots=document.getElementById('dots'), hc=document.getElementById('heroCount');
+  const slides=document.getElementById('slides'), dots=document.getElementById('dots'), hc=document.getElementById('heroCount'),
+        hudLoc=document.getElementById('hudLoc'), hudCoord=document.getElementById('hudCoord'), heroBar=document.getElementById('heroBar');
   picks.forEach((p,i)=>{
     const fig=document.createElement('figure'); if(i===0) fig.className='on';
     fig.innerHTML=`<img src="assets/p/${p.slug}.jpg" alt="" ${i?'loading="lazy"':''} decoding="async">`;
@@ -334,13 +395,27 @@ function initHero(){
     b.onclick=()=>setSlide(i); dots.appendChild(b);
   });
   let idx=0;
-  const setSlide=i=>{ idx=(i+picks.length)%picks.length;
+  const setSlide=i=>{
+    idx=(i+picks.length)%picks.length;
+    const cur=picks[idx];
     [...slides.children].forEach((f,n)=>f.classList.toggle('on',n===idx));
     [...dots.children].forEach((d,n)=>d.classList.toggle('on',n===idx));
-    hc.textContent=String(idx+1).padStart(2,'0')+' / '+String(picks.length).padStart(2,'0'); };
+    hc.textContent=String(idx+1).padStart(2,'0')+' / '+String(picks.length).padStart(2,'0');
+    if(hudLoc) hudLoc.textContent=placeName(cur).toUpperCase();
+    if(hudCoord && cur.lat && cur.lon) {
+      hudCoord.textContent=`${Math.abs(cur.lat).toFixed(4)}° ${cur.lat>=0?'N':'S'} · ${Math.abs(cur.lon).toFixed(4)}° ${cur.lon>=0?'E':'W'}`;
+    }
+    if(heroBar){
+      heroBar.style.transition='none';
+      heroBar.style.width='0%';
+      void heroBar.offsetWidth;
+      heroBar.style.transition='width 7s linear';
+      heroBar.style.width='100%';
+    }
+  };
   setSlide(0);
   let t=setInterval(()=>setSlide(idx+1),7000);
-  document.addEventListener('visibilitychange',()=>{ clearInterval(t); if(!document.hidden) t=setInterval(()=>setSlide(idx+1),7000); });
+  document.addEventListener('visibilitychange',()=>{ clearInterval(t); if(!document.hidden){ setSlide(idx); t=setInterval(()=>setSlide(idx+1),7000); } });
 }
 
 function initStats(){
@@ -352,10 +427,19 @@ function initStats(){
   document.getElementById('mq').innerHTML=[...places,...places].map(t=>`<span>${t}</span>`).join('');
 }
 
+const isNight = p => {
+  const m = p.slug.match(/-(\d{2})\d{4}$/);
+  return m && (+m[1] >= 20 || +m[1] < 6);
+};
+
 function initChips(){
   const chips=document.getElementById('chips');
-  const items=[['all','Όλα',PHOTOS.length],
-    ...AREAS.filter(([id])=>PHOTOS.some(p=>p.area===id)).map(([id,name])=>[id,name,PHOTOS.filter(p=>p.area===id).length])];
+  const nightCount = PHOTOS.filter(isNight).length;
+  const items=[
+    ['all','Όλα',PHOTOS.length],
+    ['night','🌙 Νύχτα',nightCount],
+    ...AREAS.filter(([id])=>id!=='other'&&PHOTOS.some(p=>p.area===id)).map(([id,name])=>[id,name,PHOTOS.filter(p=>p.area===id).length])
+  ];
   chips.innerHTML=items.map(([id,name,n])=>`<button class="chip${id==='all'?' on':''}" data-a="${id}">${name}<b>${n}</b></button>`).join('');
   chips.onclick=e=>{
     const b=e.target.closest('.chip'); if(!b) return;
@@ -392,7 +476,9 @@ function buildShowcase(){
 
 function render(reset){
   if(reset){
-    view = active==='all' ? SHOWCASE : PHOTOS.filter(p=>p.area===active);
+    if(active==='all') view = SHOWCASE;
+    else if(active==='night') view = PHOTOS.filter(isNight);
+    else view = PHOTOS.filter(p=>p.area===active);
     shown = 0; grid.innerHTML='';
   }
   const slice = view.slice(shown, shown+PAGE);
@@ -412,13 +498,21 @@ more.onclick=()=>render(false);
 
 /* lightbox */
 const lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg'),
-      lbCap=document.getElementById('lbCap'), lbArea=document.getElementById('lbArea'), lbCount=document.getElementById('lbCount');
+      lbCap=document.getElementById('lbCap'), lbArea=document.getElementById('lbArea'), lbCount=document.getElementById('lbCount'),
+      lbMap=document.getElementById('lbMap'), lbFs=document.getElementById('lbFs');
 let li=0;
 function openLb(i){
   li=i; const p=view[i];
   lbImg.src=`assets/p/${p.slug}.jpg`; lbImg.alt=AREA[p.area];
   lbCap.textContent=placeName(p); lbArea.textContent=dateGr(p.date);
   lbCount.textContent=String(i+1).padStart(2,'0')+' / '+String(view.length).padStart(2,'0');
+  if(p.lat && p.lon){
+    lbMap.href=`https://www.google.com/maps?q=${p.lat},${p.lon}&z=14`;
+    lbMap.textContent=`📍 ${Math.abs(p.lat).toFixed(3)}°${p.lat>=0?'N':'S'}, ${Math.abs(p.lon).toFixed(3)}°${p.lon>=0?'E':'W'} ↗`;
+    lbMap.hidden=false;
+  } else {
+    lbMap.hidden=true;
+  }
   lb.classList.add('on'); document.body.classList.add('lock');
   [i-1,i+1].forEach(j=>{ const q=view[(j+view.length)%view.length]; if(q) new Image().src=`assets/p/${q.slug}.jpg`; });
 }
@@ -442,6 +536,18 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.ta
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const hdr=document.getElementById('hdr');
 addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>40),{passive:true});
+if(lbFs){
+  lbFs.onclick=()=>{
+    if(!document.fullscreenElement) lb.requestFullscreen?.().catch(()=>{});
+    else document.exitFullscreen?.().catch(()=>{});
+  };
+}
+const toTop = document.getElementById('toTop');
+if(toTop){
+  toTop.onclick = () => window.scrollTo({top:0, behavior:'smooth'});
+  addEventListener('scroll', () => { toTop.classList.toggle('show', scrollY > 600); }, {passive:true});
+}
 </script>
+<button class="totop" id="toTop" aria-label="Επιστροφή στην αρχή">↑</button>
 </body>
 </html>
