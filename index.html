@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="assets/favicon.png">
 <title>Dimitrios Koniaris — Drone Photography | Κομοτηνή, Θράκη</title>
 <meta name="description" content="Αεροφωτογραφίες από drone: Κομοτηνή, Ροδόπη, Θάσος, Λευκάδα, Κέρκυρα, Πάργα, Ναύπλιο, Μετέωρα. Μέρα, νύχτα και στο μεταίχμιο.">
 <meta property="og:title" content="Dimitrios Koniaris — Drone Photography">
@@ -33,9 +34,11 @@ h1,h2,h3,blockquote{font-family:var(--serif);font-weight:400;letter-spacing:-.02
 /* nav */
 header{position:fixed;inset:0 0 auto;z-index:60;display:flex;align-items:center;justify-content:space-between;gap:24px;
   padding:22px var(--pad);transition:background .5s,padding .5s,border-color .5s;border-bottom:1px solid transparent}
-header.scrolled{background:rgba(10,10,11,.82);backdrop-filter:blur(18px) saturate(140%);border-bottom-color:var(--line);padding-top:14px;padding-bottom:14px}
+header.scrolled{background:rgba(10,10,11,.82);backdrop-filter:blur(18px) saturate(140%);border-bottom-color:var(--line);padding-top:10px;padding-bottom:10px}
+header.scrolled .brand img{height:50px}
 .brand{display:flex;flex-direction:column;text-decoration:none;font-family:var(--serif);font-size:17px;line-height:1.15}
-.brand span{font-family:var(--sans);font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.brand img{height:68px;width:auto;display:block;transition:height .5s;filter:drop-shadow(0 3px 12px rgba(0,0,0,.6))}
+.brand span{font-family:var(--sans);font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted);margin-top:4px;margin-left:2px}
 nav{display:flex;gap:clamp(14px,2.4vw,34px)}
 nav a{text-decoration:none;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;opacity:.72;position:relative;padding:4px 0;transition:opacity .3s}
 nav a::after{content:'';position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s}
@@ -210,6 +213,7 @@ footer{padding:clamp(40px,6vw,70px) var(--pad) 30px;border-top:1px solid var(--l
 @media(max-width:700px){
   header{padding:14px 18px;gap:10px}
   .brand{font-size:13px;line-height:1.1}
+  .brand img{height:44px}
   .brand span{font-size:7px;letter-spacing:.18em;margin-top:3px}
   nav{gap:12px}
   nav a{font-size:9px;letter-spacing:.06em;padding:2px 0}
@@ -227,7 +231,7 @@ footer{padding:clamp(40px,6vw,70px) var(--pad) 30px;border-top:1px solid var(--l
 <div class="grain" aria-hidden="true"></div>
 
 <header id="hdr">
-  <a class="brand" href="#top">Dimitrios Koniaris<span>Drone Photography</span></a>
+  <a class="brand" href="#top"><img src="assets/logo.png" alt="dKoniaris — Drone Photography" width="480" height="281"><span>Drone Photography</span></a>
   <nav>
     <a href="#work">Έργα</a>
     <a href="#contact">Επικοινωνία</a>
